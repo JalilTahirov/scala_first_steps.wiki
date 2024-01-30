@@ -1,1 +1,7 @@
-Welcome to the scala_first_steps wiki!
+
+````
+var res = math.sqrt(3)
+res * res
+"crazy"  * 3
+
+````
